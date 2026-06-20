@@ -85,6 +85,7 @@ const SYSTEM_PATHS = [
   'reserve-report-num.mjs',
   'scan.mjs',
   'scan-ats-full.mjs',
+  'fetch-jd.mjs',
   'providers/',
   'doctor.mjs',
   'check-liveness.mjs',
